@@ -30,7 +30,7 @@
     "scripts": {
         "pre-install-cmd": "kuiper\\skeleton\\Installer::install",
         "pre-update-cmd": "kuiper\\skeleton\\Installer::install",
-        "test": ".@php -dmemory_limit=-1 /vendor/bin/phpunit tests",
+        "test": "@php -dmemory_limit=-1 ./vendor/bin/phpunit tests",
         "lint": "@php -dmemory_limit=-1 ./vendor/bin/phpstan analyze --error-format=raw",
         "container-config": "kuiper\\component\\ComponentInstaller::generate",
         "serve": "@php src/index.php --config config.conf"
